@@ -20,8 +20,6 @@ A 3-DOF (Degrees of Freedom) robotic arm built with 3D-printed parts and SG90 se
 ![Seven Robotic Arm Demo](photos/demo.gif)
 ---
 
----
-
 ## Table of Contents
 
 - [Features](#features)
